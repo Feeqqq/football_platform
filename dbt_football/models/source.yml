@@ -1,0 +1,7 @@
+version: 2
+sources:
+  - name: raw
+    schema: football_raw
+    tables:
+      - name: events
+      - name: matches

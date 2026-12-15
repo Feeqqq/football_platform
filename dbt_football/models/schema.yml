@@ -1,0 +1,34 @@
+version: 2
+models:
+  - name: stg_events
+    columns:
+      - name: event_id
+        tests: [unique, not_null]
+      - name: match_id
+        tests: [not_null]
+  - name: dim_match
+    columns:
+      - name: match_id
+        tests: [unique, not_null]
+  - name: dim_team
+    columns:
+      - name: team_id
+        tests: [unique, not_null]
+  - name: dim_player
+    columns:
+      - name: player_id
+        tests: [unique, not_null]
+  - name: fact_shots
+    columns:
+      - name: event_id
+        tests: [unique, not_null]
+      - name: match_id
+        tests:
+          - relationships:
+              to: ref('dim_match')
+              field: match_id
+      - name: team_id
+        tests:
+          - relationships:
+              to: ref('dim_team')
+              field: team_id
