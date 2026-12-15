@@ -82,7 +82,7 @@ For the live replay, start `python scripts/consumer.py` in one terminal and `pyt
 | Teams / players | 40 / 1091 |
 | Raw data in S3 | 130 Objects and 371.2 MiB |
 | dbt models | 7 |
-| dbt tests | 7 passing |
+| dbt tests | passing |
 | dbt build time | 26.08 seconds |
 | AWS cost | 0.01$ of 100$, inside the Free plan |
 
