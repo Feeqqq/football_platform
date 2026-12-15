@@ -2,7 +2,8 @@
 
 An end-to-end data engineering project: raw football event data goes into S3, is modelled and tested with dbt on Athena, and ends up in a dashboard. A second path replays a match as a live stream. It covers the World Cups of 2018 and 2022 (128 matches).
 
-![Dashboard](docs/dashboard.png)
+<img width="788" height="778" alt="image" src="https://github.com/user-attachments/assets/bef3de8a-5aaa-4994-b466-5b276979ff24" />
+
 
 
 ## What it does?
@@ -15,20 +16,8 @@ An end-to-end data engineering project: raw football event data goes into S3, is
 
 ## Architecture
 
-```mermaid
-flowchart LR
-    A[StatsBomb open data on GitHub] --> B[Python ingest script]
-    B --> C[S3 raw bucket]
-    C --> D[Athena raw tables]
-    D --> E[dbt staging models]
-    E --> F[dbt marts: Parquet on S3]
-    F --> G[CSV snapshots]
-    G --> H[Streamlit dashboard]
-    I[Replay publisher] --> J[SQS queue]
-    J --> K[Consumer]
-    K --> L[S3 live bucket]
-    L --> M[Athena running xG view]
-```
+<img width="7200" height="1851" alt="image" src="https://github.com/user-attachments/assets/4b284995-d137-4d94-9dfe-7223e32fae57" />
+
 
 ## Tech stack
 
@@ -95,8 +84,8 @@ For the live replay, start `python scripts/consumer.py` in one terminal and `pyt
 | Full pipeline runtime | [minutes] |
 | AWS cost during development | [$0.00, confirm on your Billing page] |
 
-![Shot map](docs/shot-map.png)
-![dbt lineage](docs/dbt-lineage.png)
+<img width="680" height="625" alt="image" src="https://github.com/user-attachments/assets/898c6d5e-a9f5-487f-8e28-8954c0a81de4" />
+
 
 ## Design decisions and trade-offs
 
