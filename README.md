@@ -88,7 +88,6 @@ For the live replay, start `python scripts/consumer.py` in one terminal and `pyt
 
 <img width="680" height="625" alt="image" src="https://github.com/user-attachments/assets/898c6d5e-a9f5-487f-8e28-8954c0a81de4" />
 
-z
 ## Design decisions and trade-offs
 
 - **Raw JSON first:** each event is stored whole as a JSON string and unpacked in dbt. This survives the changing event schema and keeps the raw layer replayable.
