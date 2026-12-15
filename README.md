@@ -76,17 +76,19 @@ For the live replay, start `python scripts/consumer.py` in one terminal and `pyt
 
 | Metric | Value |
 | --- | --- |
-| Matches | 128 |
-| Events | [number from Athena] |
-| Shots | [number from Athena] |
+| Matches | 128 (World Cup 2018 and 2022) |
+| Events | 462462 |
+| Shots | 3200 |
+| Teams / players | 40 / 1091 |
+| Raw data in S3 | 130 Objects and 371.2 MiB |
 | dbt models | 7 |
-| dbt tests passing | [number from dbt test] |
-| Full pipeline runtime | [minutes] |
-| AWS cost during development | [$0.00, confirm on your Billing page] |
+| dbt tests | 7 passing |
+| dbt build time | 26.08 seconds |
+| AWS cost | 0.01$ of 100$, inside the Free plan |
 
 <img width="680" height="625" alt="image" src="https://github.com/user-attachments/assets/898c6d5e-a9f5-487f-8e28-8954c0a81de4" />
 
-
+z
 ## Design decisions and trade-offs
 
 - **Raw JSON first:** each event is stored whole as a JSON string and unpacked in dbt. This survives the changing event schema and keeps the raw layer replayable.
