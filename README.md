@@ -42,6 +42,8 @@ Data: [StatsBomb open data](https://github.com/statsbomb/open-data). StatsBomb r
 | Dashboard | committed CSV snapshots | polls Athena every 5 seconds |
 | Needs AWS | no | yes |
 
+<img width="1401" height="702" alt="image" src="https://github.com/user-attachments/assets/833d3572-d800-4aa4-8cca-2781bfdefcb8" />
+
 The replay is an **event log, not video**. Each message is a JSON row such as a pass or a shot with a minute, second and pitch coordinates; a match is roughly 4,000 rows. The publisher paces them by match clock at 30x, so a 90-minute match takes about 3 minutes to play. What you see is xG accumulating on a line chart, not footage.
 
 ## Project structure
@@ -152,8 +154,6 @@ CI runs pytest, a Python compile check and `dbt parse` on every push.
 | dbt tests | all passing |
 | dbt run + test time | ~26 seconds |
 | AWS cost | 0.01$ of 100$, inside the Free plan |
-
-<img width="680" height="625" alt="Results screenshot" src="https://github.com/user-attachments/assets/898c6d5e-a9f5-487f-8e28-8954c0a81de4" />
 
 ## Design decisions and trade-offs
 
