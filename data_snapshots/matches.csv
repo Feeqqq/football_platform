@@ -1,37 +1,4 @@
 match_id,match_date,competition_name,season_name,stage,home_team_id,home_team_name,away_team_id,away_team_name,home_score,away_score
-8650,2018-07-06,FIFA World Cup,2018,Quarter-finals,781,Brazil,782,Belgium,1,2
-7584,2018-07-02,FIFA World Cup,2018,Round of 16,782,Belgium,778,Japan,3,2
-7554,2018-06-24,FIFA World Cup,2018,Group Stage,768,England,798,Panama,6,1
-7539,2018-06-19,FIFA World Cup,2018,Group Stage,789,Poland,787,Senegal,1,2
-7550,2018-06-22,FIFA World Cup,2018,Group Stage,786,Serbia,773,Switzerland,1,2
-7538,2018-06-18,FIFA World Cup,2018,Group Stage,790,Sweden,791,South Korea,1,0
-7534,2018-06-17,FIFA World Cup,2018,Group Stage,770,Germany,794,Mexico,0,1
-7543,2018-06-20,FIFA World Cup,2018,Group Stage,797,Iran,772,Spain,0,1
-7544,2018-06-20,FIFA World Cup,2018,Group Stage,783,Uruguay,799,Saudi Arabia,1,0
-7546,2018-06-21,FIFA World Cup,2018,Group Stage,771,France,784,Peru,1,0
-7545,2018-06-21,FIFA World Cup,2018,Group Stage,779,Argentina,785,Croatia,0,3
-7585,2018-07-03,FIFA World Cup,2018,Round of 16,769,Colombia,768,England,1,1
-7569,2018-06-28,FIFA World Cup,2018,Group Stage,798,Panama,777,Tunisia,1,2
-7572,2018-06-28,FIFA World Cup,2018,Group Stage,778,Japan,789,Poland,0,1
-7561,2018-06-26,FIFA World Cup,2018,Group Stage,793,Iceland,785,Croatia,1,2
-7540,2018-06-19,FIFA World Cup,2018,Group Stage,796,Russia,774,Egypt,3,1
-7531,2018-06-16,FIFA World Cup,2018,Group Stage,779,Argentina,793,Iceland,1,1
-7570,2018-06-28,FIFA World Cup,2018,Group Stage,768,England,782,Belgium,0,1
-7586,2018-07-03,FIFA World Cup,2018,Round of 16,790,Sweden,773,Switzerland,1,0
-7557,2018-06-25,FIFA World Cup,2018,Group Stage,797,Iran,780,Portugal,1,1
-7542,2018-06-20,FIFA World Cup,2018,Group Stage,780,Portugal,788,Morocco,1,0
-8656,2018-07-11,FIFA World Cup,2018,Semi-finals,785,Croatia,768,England,2,1
-7548,2018-06-22,FIFA World Cup,2018,Group Stage,781,Brazil,795,Costa Rica,2,0
-7578,2018-06-15,FIFA World Cup,2018,Group Stage,774,Egypt,783,Uruguay,0,1
-7553,2018-06-23,FIFA World Cup,2018,Group Stage,791,South Korea,794,Mexico,1,2
-7536,2018-06-18,FIFA World Cup,2018,Group Stage,782,Belgium,798,Panama,3,0
-7555,2018-06-24,FIFA World Cup,2018,Group Stage,789,Poland,769,Colombia,0,3
-7576,2018-06-15,FIFA World Cup,2018,Group Stage,780,Portugal,772,Spain,3,3
-7565,2018-06-27,FIFA World Cup,2018,Group Stage,786,Serbia,781,Brazil,0,2
-7551,2018-06-23,FIFA World Cup,2018,Group Stage,770,Germany,790,Sweden,2,1
-7537,2018-06-18,FIFA World Cup,2018,Group Stage,777,Tunisia,768,England,1,2
-3857262,2022-12-02,FIFA World Cup,2022,Group Stage,791,South Korea,780,Portugal,2,1
-7559,2018-06-25,FIFA World Cup,2018,Group Stage,799,Saudi Arabia,774,Egypt,2,1
 3857276,2022-12-01,FIFA World Cup,2022,Group Stage,1833,Canada,788,Morocco,1,2
 3857271,2022-11-21,FIFA World Cup,2022,Group Stage,768,England,797,Iran,6,2
 3857296,2022-12-01,FIFA World Cup,2022,Group Stage,785,Croatia,782,Belgium,0,0
@@ -47,22 +14,6 @@ match_id,match_date,competition_name,season_name,stage,home_team_id,home_team_na
 3857298,2022-11-24,FIFA World Cup,2022,Group Stage,780,Portugal,4885,Ghana,3,2
 3857285,2022-11-21,FIFA World Cup,2022,Group Stage,787,Senegal,941,Netherlands,0,2
 3857282,2022-11-21,FIFA World Cup,2022,Group Stage,1839,United States,907,Wales,1,1
-3857297,2022-11-26,FIFA World Cup,2022,Group Stage,789,Poland,799,Saudi Arabia,2,0
-3857294,2022-11-29,FIFA World Cup,2022,Group Stage,941,Netherlands,3566,Qatar,2,0
-3857266,2022-11-26,FIFA World Cup,2022,Group Stage,771,France,776,Denmark,2,1
-3857284,2022-11-23,FIFA World Cup,2022,Group Stage,770,Germany,778,Japan,1,2
-3857254,2022-11-22,FIFA World Cup,2022,Group Stage,776,Denmark,777,Tunisia,0,0
-3857265,2022-11-22,FIFA World Cup,2022,Group Stage,794,Mexico,789,Poland,0,0
-3857301,2022-11-25,FIFA World Cup,2022,Group Stage,3566,Qatar,787,Senegal,1,3
-3857268,2022-11-23,FIFA World Cup,2022,Group Stage,782,Belgium,1833,Canada,1,0
-3857269,2022-11-28,FIFA World Cup,2022,Group Stage,781,Brazil,773,Switzerland,1,0
-3869321,2022-12-09,FIFA World Cup,2022,Quarter-finals,941,Netherlands,779,Argentina,2,2
-3857292,2022-12-01,FIFA World Cup,2022,Group Stage,795,Costa Rica,770,Germany,2,4
-3857295,2022-11-27,FIFA World Cup,2022,Group Stage,778,Japan,795,Costa Rica,0,1
-3869685,2022-12-18,FIFA World Cup,2022,Final,779,Argentina,771,France,3,3
-3869684,2022-12-17,FIFA World Cup,2022,3rd Place Final,785,Croatia,788,Morocco,2,1
-3857256,2022-12-02,FIFA World Cup,2022,Group Stage,786,Serbia,773,Switzerland,2,3
-3869151,2022-12-03,FIFA World Cup,2022,Round of 16,779,Argentina,792,Australia,2,1
 3857257,2022-11-30,FIFA World Cup,2022,Group Stage,792,Australia,776,Denmark,1,0
 3857258,2022-11-24,FIFA World Cup,2022,Group Stage,781,Brazil,786,Serbia,2,0
 3857288,2022-11-26,FIFA World Cup,2022,Group Stage,777,Tunisia,792,Australia,0,1
@@ -95,6 +46,55 @@ match_id,match_date,competition_name,season_name,stage,home_team_id,home_team_na
 3857281,2022-11-27,FIFA World Cup,2022,Group Stage,785,Croatia,1833,Canada,4,1
 3857280,2022-12-02,FIFA World Cup,2022,Group Stage,2722,Cameroon,781,Brazil,1,0
 3857279,2022-11-22,FIFA World Cup,2022,Group Stage,771,France,792,Australia,4,1
+7559,2018-06-25,FIFA World Cup,2018,Group Stage,799,Saudi Arabia,774,Egypt,2,1
+3857297,2022-11-26,FIFA World Cup,2022,Group Stage,789,Poland,799,Saudi Arabia,2,0
+3857294,2022-11-29,FIFA World Cup,2022,Group Stage,941,Netherlands,3566,Qatar,2,0
+3857266,2022-11-26,FIFA World Cup,2022,Group Stage,771,France,776,Denmark,2,1
+3857284,2022-11-23,FIFA World Cup,2022,Group Stage,770,Germany,778,Japan,1,2
+3857254,2022-11-22,FIFA World Cup,2022,Group Stage,776,Denmark,777,Tunisia,0,0
+3857265,2022-11-22,FIFA World Cup,2022,Group Stage,794,Mexico,789,Poland,0,0
+3857301,2022-11-25,FIFA World Cup,2022,Group Stage,3566,Qatar,787,Senegal,1,3
+3857268,2022-11-23,FIFA World Cup,2022,Group Stage,782,Belgium,1833,Canada,1,0
+3857269,2022-11-28,FIFA World Cup,2022,Group Stage,781,Brazil,773,Switzerland,1,0
+3869321,2022-12-09,FIFA World Cup,2022,Quarter-finals,941,Netherlands,779,Argentina,2,2
+3857292,2022-12-01,FIFA World Cup,2022,Group Stage,795,Costa Rica,770,Germany,2,4
+3857295,2022-11-27,FIFA World Cup,2022,Group Stage,778,Japan,795,Costa Rica,0,1
+3869685,2022-12-18,FIFA World Cup,2022,Final,779,Argentina,771,France,3,3
+3869684,2022-12-17,FIFA World Cup,2022,3rd Place Final,785,Croatia,788,Morocco,2,1
+3857256,2022-12-02,FIFA World Cup,2022,Group Stage,786,Serbia,773,Switzerland,2,3
+3869151,2022-12-03,FIFA World Cup,2022,Round of 16,779,Argentina,792,Australia,2,1
+3857262,2022-12-02,FIFA World Cup,2022,Group Stage,791,South Korea,780,Portugal,2,1
+8650,2018-07-06,FIFA World Cup,2018,Quarter-finals,781,Brazil,782,Belgium,1,2
+7584,2018-07-02,FIFA World Cup,2018,Round of 16,782,Belgium,778,Japan,3,2
+7554,2018-06-24,FIFA World Cup,2018,Group Stage,768,England,798,Panama,6,1
+7539,2018-06-19,FIFA World Cup,2018,Group Stage,789,Poland,787,Senegal,1,2
+7550,2018-06-22,FIFA World Cup,2018,Group Stage,786,Serbia,773,Switzerland,1,2
+7538,2018-06-18,FIFA World Cup,2018,Group Stage,790,Sweden,791,South Korea,1,0
+7534,2018-06-17,FIFA World Cup,2018,Group Stage,770,Germany,794,Mexico,0,1
+7543,2018-06-20,FIFA World Cup,2018,Group Stage,797,Iran,772,Spain,0,1
+7544,2018-06-20,FIFA World Cup,2018,Group Stage,783,Uruguay,799,Saudi Arabia,1,0
+7546,2018-06-21,FIFA World Cup,2018,Group Stage,771,France,784,Peru,1,0
+7545,2018-06-21,FIFA World Cup,2018,Group Stage,779,Argentina,785,Croatia,0,3
+7585,2018-07-03,FIFA World Cup,2018,Round of 16,769,Colombia,768,England,1,1
+7569,2018-06-28,FIFA World Cup,2018,Group Stage,798,Panama,777,Tunisia,1,2
+7572,2018-06-28,FIFA World Cup,2018,Group Stage,778,Japan,789,Poland,0,1
+7561,2018-06-26,FIFA World Cup,2018,Group Stage,793,Iceland,785,Croatia,1,2
+7540,2018-06-19,FIFA World Cup,2018,Group Stage,796,Russia,774,Egypt,3,1
+7531,2018-06-16,FIFA World Cup,2018,Group Stage,779,Argentina,793,Iceland,1,1
+7570,2018-06-28,FIFA World Cup,2018,Group Stage,768,England,782,Belgium,0,1
+7586,2018-07-03,FIFA World Cup,2018,Round of 16,790,Sweden,773,Switzerland,1,0
+7557,2018-06-25,FIFA World Cup,2018,Group Stage,797,Iran,780,Portugal,1,1
+7542,2018-06-20,FIFA World Cup,2018,Group Stage,780,Portugal,788,Morocco,1,0
+8656,2018-07-11,FIFA World Cup,2018,Semi-finals,785,Croatia,768,England,2,1
+7548,2018-06-22,FIFA World Cup,2018,Group Stage,781,Brazil,795,Costa Rica,2,0
+7578,2018-06-15,FIFA World Cup,2018,Group Stage,774,Egypt,783,Uruguay,0,1
+7553,2018-06-23,FIFA World Cup,2018,Group Stage,791,South Korea,794,Mexico,1,2
+7536,2018-06-18,FIFA World Cup,2018,Group Stage,782,Belgium,798,Panama,3,0
+7555,2018-06-24,FIFA World Cup,2018,Group Stage,789,Poland,769,Colombia,0,3
+7576,2018-06-15,FIFA World Cup,2018,Group Stage,780,Portugal,772,Spain,3,3
+7565,2018-06-27,FIFA World Cup,2018,Group Stage,786,Serbia,781,Brazil,0,2
+7551,2018-06-23,FIFA World Cup,2018,Group Stage,770,Germany,790,Sweden,2,1
+7537,2018-06-18,FIFA World Cup,2018,Group Stage,777,Tunisia,768,England,1,2
 7580,2018-06-30,FIFA World Cup,2018,Round of 16,771,France,779,Argentina,4,3
 7581,2018-07-01,FIFA World Cup,2018,Round of 16,785,Croatia,776,Denmark,1,1
 7549,2018-06-22,FIFA World Cup,2018,Group Stage,775,Nigeria,793,Iceland,2,0

@@ -137,7 +137,7 @@ with batch_tab:
     ms = shots[(shots['match_id'] == match_id) & (~shots['is_shootout'])]
 
     pitch = Pitch(pitch_type='statsbomb')
-    fig, ax = pitch.draw(figsize=(10, 7))
+    fig, ax = pitch.draw(figsize=(7.5, 5))
     for team, grp in ms.groupby('team_name'):
         pitch.scatter(grp['x'], grp['y'], s=grp['xg'] * 800 + 40, ax=ax,
                       label=team, alpha=0.7)
