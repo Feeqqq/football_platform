@@ -125,26 +125,31 @@ def render_live():
 batch_tab, live_tab = st.tabs(['Batch (CSV snapshots)', 'Live replay (Athena)'])
 
 with batch_tab:
-    st.header('Goals vs xG by team, top 15 by xG (World Cups 2018 and 2022)')
-    by_team = (team_match.groupby('team_name')[['total_xg', 'goals']]
-               .sum().sort_values('total_xg', ascending=False).head(15))
-    st.bar_chart(by_team)
-    st.caption('Goals include own goals and exclude penalty shootouts; xG excludes shootouts.')
+    chart_col, map_col = st.columns([1, 1.1], gap='large')
 
-    st.header('Shot map')
-    choice = st.selectbox('Match', matches['label'], key='batch_match')
-    match_id = label_to_match_id[choice]
-    ms = shots[(shots['match_id'] == match_id) & (~shots['is_shootout'])]
+    with chart_col:
+        st.subheader('Goals vs xG by team')
+        st.caption('Top 15 by xG · World Cups 2018 and 2022 · own goals included, '
+                   'shootouts excluded')
+        by_team = (team_match.groupby('team_name')[['total_xg', 'goals']]
+                   .sum().sort_values('total_xg', ascending=False).head(15))
+        st.bar_chart(by_team, horizontal=True, height=380)
 
-    pitch = Pitch(pitch_type='statsbomb')
-    fig, ax = pitch.draw(figsize=(7.5, 5))
-    for team, grp in ms.groupby('team_name'):
-        pitch.scatter(grp['x'], grp['y'], s=grp['xg'] * 800 + 40, ax=ax,
-                      label=team, alpha=0.7)
-    ax.legend()
-    st.pyplot(fig)
-    st.caption('Data: StatsBomb open data. Bubble size shows xG. '
-               'Penalty shootout kicks excluded.')
+    with map_col:
+        st.subheader('Shot map')
+        choice = st.selectbox('Match', matches['label'], key='batch_match')
+        match_id = label_to_match_id[choice]
+        ms = shots[(shots['match_id'] == match_id) & (~shots['is_shootout'])]
+
+        pitch = Pitch(pitch_type='statsbomb')
+        fig, ax = pitch.draw(figsize=(6, 4))
+        for team, grp in ms.groupby('team_name'):
+            pitch.scatter(grp['x'], grp['y'], s=grp['xg'] * 400 + 25, ax=ax,
+                          label=team, alpha=0.7)
+        ax.legend(loc='lower left', fontsize=7, framealpha=0.6)
+        st.pyplot(fig)
+        st.caption('Data: StatsBomb open data. Bubble size shows xG. '
+                   'Penalty shootout kicks excluded.')
 
 with live_tab:
     render_live()
