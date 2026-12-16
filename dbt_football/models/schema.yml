@@ -32,3 +32,9 @@ models:
           - relationships:
               to: ref('dim_team')
               field: team_id
+  - name: fact_match_team
+    columns:
+      - name: match_id
+        tests: [not_null]
+      - name: goals
+        tests: [not_null]

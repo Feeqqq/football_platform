@@ -1,0 +1,4 @@
+# Dashboard only: the Batch tab reads the committed CSV snapshots and needs no AWS.
+pandas~=3.1
+mplsoccer~=1.8
+streamlit~=1.68

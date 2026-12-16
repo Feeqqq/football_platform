@@ -13,5 +13,6 @@ select
   cast(json_extract_scalar(payload, '$.location[0]') as double) as x,
   cast(json_extract_scalar(payload, '$.location[1]') as double) as y,
   cast(json_extract_scalar(payload, '$.shot.statsbomb_xg') as double) as xg,
-  json_extract_scalar(payload, '$.shot.outcome.name')       as shot_outcome
+  json_extract_scalar(payload, '$.shot.outcome.name')       as shot_outcome,
+  cast(json_extract_scalar(payload, '$.period') as bigint) = 5 as is_shootout
 from {{ source('raw', 'events') }}

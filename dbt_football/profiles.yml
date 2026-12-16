@@ -3,11 +3,13 @@ football:
   outputs:
     dev:
       type: athena
-      region_name: "{{ env_var('FOOTBALL_REGION') }}"
+      # Defaults keep `dbt parse`/`dbt compile` usable without env.sh; `dbt run`
+      # still needs real credentials and buckets.
+      region_name: "{{ env_var('FOOTBALL_REGION', 'us-east-1') }}"
       database: awsdatacatalog
       schema: football_analytics
-      s3_staging_dir: "s3://football-{{ env_var('FOOTBALL_SUFFIX') }}-results/dbt/"
-      s3_data_dir: "s3://football-{{ env_var('FOOTBALL_SUFFIX') }}-marts/"
+      s3_staging_dir: "s3://football-{{ env_var('FOOTBALL_SUFFIX', 'local') }}-results/dbt/"
+      s3_data_dir: "s3://football-{{ env_var('FOOTBALL_SUFFIX', 'local') }}-marts/"
       s3_data_naming: schema_table
       work_group: football
       threads: 4

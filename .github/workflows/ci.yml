@@ -1,0 +1,35 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    env:
+      FOOTBALL_SUFFIX: ci
+      FOOTBALL_REGION: us-east-1
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: |
+            requirements.txt
+            requirements-dev.txt
+
+      - name: Install dependencies
+        run: pip install -r requirements-dev.txt
+
+      - name: Compile Python
+        run: python -m compileall -q app.py scripts tests
+
+      - name: Snapshot and dashboard tests
+        run: pytest -q
+
+      - name: Parse dbt project
+        run: dbt parse --project-dir dbt_football --profiles-dir dbt_football

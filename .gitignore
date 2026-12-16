@@ -1,6 +1,9 @@
 .venv/
 __pycache__/
+.pytest_cache/
 target/
 dbt_packages/
 logs/
 .DS_Store
+env.sh
+.user.yml

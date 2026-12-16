@@ -51,15 +51,36 @@ location 's3://{BUCKET_LIVE}/live/events/'
 run('''
 create or replace view football_live.running_xg as
 with shots as (
-  select distinct
+  select
     event_id,
+    match_id,
     json_extract_scalar(payload, '$.team.name') as team,
     cast(json_extract_scalar(payload, '$.minute') as integer) as minute,
+    cast(json_extract_scalar(payload, '$.second') as integer) as second,
+    cast(json_extract_scalar(payload, '$.index') as bigint) as event_index,
     cast(json_extract_scalar(payload, '$.shot.statsbomb_xg') as double) as xg
   from football_live.events
   where json_extract_scalar(payload, '$.type.name') = 'Shot'
+    and cast(json_extract_scalar(payload, '$.period') as integer) <> 5
+),
+deduped as (
+  select event_id, match_id, team, minute, second, event_index, xg
+  from (
+    select *, row_number() over (partition by event_id order by event_index) as rn
+    from shots
+  )
+  where rn = 1
 )
-select team, minute,
-  sum(xg) over (partition by team order by minute) as running_xg
-from shots
+select
+  match_id,
+  team,
+  minute,
+  second,
+  event_index,
+  sum(xg) over (
+    partition by match_id, team
+    order by minute, second, event_index
+    rows between unbounded preceding and current row
+  ) as running_xg
+from deduped
 ''')
