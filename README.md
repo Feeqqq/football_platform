@@ -4,7 +4,8 @@
 
 An end-to-end data engineering project on the 2018 and 2022 World Cups (128 matches). StatsBomb's open event data is ingested to S3, modelled and tested with dbt on Athena, and served in a Streamlit dashboard. A second path replays a match's event log through SQS to demonstrate a streaming pipeline, including a running-xG chart.
 
-<img width="788" height="778" alt="Dashboard screenshot" src="https://github.com/user-attachments/assets/bef3de8a-5aaa-4994-b466-5b276979ff24" />
+<img width="1379" height="772" alt="image" src="https://github.com/user-attachments/assets/80946b0d-d4b7-46f6-ac12-de8a2e21ded0" />
+
 
 ## What it does
 
@@ -17,28 +18,7 @@ An end-to-end data engineering project on the 2018 and 2022 World Cups (128 matc
 
 ## Architecture
 
-```mermaid
-flowchart TD
-    SB["StatsBomb open data"]
-
-    subgraph BATCH["Batch"]
-        ING["to_s3.py"] --> RAW[("S3 raw +<br/>Athena")]
-        RAW --> DBT["dbt marts"]
-        DBT --> SNAP["CSV snapshots"]
-    end
-
-    subgraph LIVE["Live replay"]
-        PUB["publisher 30x"] --> SQS[["SQS"]]
-        SQS --> CON["consumer"]
-        CON --> VIEW[("S3 live +<br/>running_xg")]
-    end
-
-    DASH["Streamlit dashboard"]
-    SB --> ING
-    SB --> PUB
-    SNAP --> DASH
-    VIEW --> DASH
-```
+<img width="5760" height="2061" alt="image" src="https://github.com/user-attachments/assets/23d6921f-366c-488d-a242-6d91ad6df0dd" />
 
 **Batch path.** `to_s3.py` → S3 raw → Athena raw tables → dbt staging and marts (Parquet) → `export_snapshots.py` → Streamlit **Batch** tab.
 
@@ -83,49 +63,7 @@ env.sh.example    template for the local env.sh (not committed)
 - Staging: `stg_events` (one row per match event, unpacked from raw JSON), `stg_matches`.
 - Marts: `dim_match`, `dim_team`, `dim_player`, `fact_shots`, `fact_match_team` (shots, total xG and goals per team per match).
 
-```mermaid
-erDiagram
-    dim_match ||--o{ fact_match_team : "match_id"
-    dim_match ||--o{ fact_shots : "match_id"
-    dim_team ||--o{ fact_match_team : "team_id"
-    dim_team ||--o{ fact_shots : "team_id"
-    dim_player ||--o{ fact_shots : "player_id"
-
-    dim_match {
-        bigint match_id PK
-        date match_date
-        bigint home_team_id FK
-        bigint away_team_id FK
-        bigint home_score
-        bigint away_score
-    }
-    dim_team {
-        bigint team_id PK
-        string team_name
-    }
-    dim_player {
-        bigint player_id PK
-        string player_name
-    }
-    fact_match_team {
-        bigint match_id FK
-        bigint team_id FK
-        int shots
-        double total_xg
-        int goals_from_shots
-        int own_goals_for
-        int goals
-    }
-    fact_shots {
-        string event_id PK
-        bigint match_id FK
-        bigint team_id FK
-        bigint player_id FK
-        double xg
-        string shot_outcome
-        boolean is_shootout
-    }
-```
+<img width="600" height="720" alt="image" src="https://github.com/user-attachments/assets/26c3e4c3-c368-4222-a90d-6a1208d674d9" />
 
 ### Metric definitions
 
